@@ -1,4 +1,4 @@
-1. create commands or notebook so that I can reproduce the Iraq modeling results and plots: data on Xenodo, `save_for_modelling.py $MIMTPY_SAMPLES/Darbandikan.txt`,  modeling commands, commands for final plots.  Your ibis control file input files should be in your ~/insarlab/infiles/lvxr con gihub (see my example):
+1. create commands or notebook so that I can reproduce the Iraq modeling results and plots: data on Xenodo, `save_for_modelling.py $MIMTPY_SAMPLES/Darbandikan.txt`,  modeling commands, commands for final plots.  Your gbis control file input files should be in your ~/insarlab/infiles/lvxr on gihub (see my example):
 ```
 /nethome/famelung/insarlab/infiles[1005] ls
 bkv3  famelung	lvxr  sxh733  sxm1611  yzhang1
