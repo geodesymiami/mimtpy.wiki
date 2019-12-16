@@ -22,4 +22,33 @@ https://github.com/geodesymiami/rsmas_insar/blob/master/docs/set_up_miami.md
 
 5. Write Iraq paper.
 
+# Post seismic deformation presentation:
+## Basic mechanisms
+- Strength profiles (e.g. Burgmann @ Dresen 2008)
+- mechanism of deformation (quartz, what temperatures)
+- rheology (non-linear transients immediately after quake, later newtonian, example Denali 2002, Landers+Hector Mine)
+- Big quakes (Chile, Alaska, Sumatra, Japan): how much post-seismic, where it is occurring?
+- difficulties at subduction zones (effect of dip, trench movement ?)
+## Subduction earthquakes
+- Crustal deformation following great subduction earthquakes controlled by earthquake size and mantle rheology
+e.g.: T Sun, K Wang, J He, Journal of Geophysical Research: Solid Earth 123 (6), 5323-5345
+Wang Nature, science papers
+## Continental earthquakes
+summary of previous studies
+
+## earthquake triggering by post-seismic deformation 
+(e.g. AM Freed: EARTHQUAKE TRIGGERING BY STATIC, DYNAMIC, AND POSTSEISMIC STRESS TRANSFER)
+## China:
+- Heatflow
+- crustal thickness
+- lower crustal information
+- summary of previous studies
+
+- where would we expect lateral variations of rheology?
+Fault behavior and lower crustal rheology inferred from the first seven years of postseismic GPS data after the 2008 Wenchuan earthquake
+
+
+
+
+
 
